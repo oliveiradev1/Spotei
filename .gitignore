@@ -1,0 +1,32 @@
+# Sistema operacional
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editores
+.vscode/
+.idea/
+*.swp
+*~
+
+# Segredos e ambiente local
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Dependências e build (caso algo seja testado localmente)
+node_modules/
+dist/
+build/
+.next/
+
+# Logs e temporários
+*.log
+tmp/
+.temp/
+
+# Pacotes do aplicativo (ficam nas releases, não no repositório)
+*.apk
+*.aab
