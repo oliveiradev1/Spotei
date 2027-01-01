@@ -21,8 +21,10 @@ obrigatório.
 - **Confirme o carro.** O app sugere marca e modelo, você confirma ou
   corrige, escreve a legenda do flagra e as modificações, que se
   organizam sozinhas na carta.
-- **Monte sua coleção.** Cartas com raridade e XP, álbuns, cartas
-  fixadas no perfil e nível de colecionador.
+- **Monte sua coleção.** Cartas com raridade e XP, álbuns, conjuntos
+  da sua cidade para completar flagrando, cartas fixadas no perfil e
+  nível de colecionador. Se a gravação na nuvem falhar, a carta fica
+  guardada no aparelho como pendente e tenta de novo ao entrar.
 - **Mostre para quem entende.** Perfil público com link curto
   `spotei.vercel.app/@usuario` e cada carta com código curto próprio
   em `spotei.vercel.app/c/CODIGO`, fácil de colar em qualquer lugar.
@@ -57,12 +59,25 @@ conta subindo e a barra inferior desliza sobre o feed.
 A raridade é do modelo, da versão e do ano, ajustada pela cidade,
 nunca só da marca. Carro elétrico comum é Comum, com pouco XP.
 
+E a cidade conta de verdade: os flagras verificados da sua cidade
+nos últimos 30 e 90 dias pesam na raridade. Modelo que aparece
+demais por aí desce um degrau; modelo que quase não aparece em
+cidade movimentada sobe um, sempre com limite: carro comum de rua
+nunca vira lendário e carro do topo nunca vira comum. A carta
+explica, por exemplo: "Raro em Brasília: 3 flagras verificados
+desse modelo nos últimos 90 dias".
+
 ## Privacidade e jogo limpo
 
 A placa e os rostos são borrados antes de qualquer publicação. Só a
 cidade aparece, nunca o endereço nem a localização exata. Denúncias
 são revisadas para manter o feed limpo, e bloquear alguém esconde
-cartas, comentários e perfil dos dois lados.
+cartas, comentários e perfil dos dois lados. A medição mínima do
+aplicativo não leva nome, e-mail, cidade, foto nem localização, e
+dá para desligar em Configurações, Privacidade.
+
+O site é só apresentação, perfil público, carta pelo link curto e
+página de baixar: fotografar e colecionar é no aplicativo.
 
 ## Baixar
 
